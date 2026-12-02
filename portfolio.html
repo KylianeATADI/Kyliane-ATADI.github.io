@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kyliane Atadi – Portfolio Data Analyst</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#F2F5F7;--surface:#FFFFFF;--ink:#12202F;--muted:#4F6070;--accent:#0B7A75;--on-accent:#FFFFFF;--line:#D5DEE5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1A24;--surface:#152431;--ink:#E8EEF2;--muted:#9FB1BF;--accent:#3FC1B8;--on-accent:#0E1A24;--line:#25384A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1A24;--surface:#152431;--ink:#E8EEF2;--muted:#9FB1BF;--accent:#3FC1B8;--on-accent:#0E1A24;--line:#25384A;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem 0}
+header.top strong{font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:end;padding:4rem 0 5rem}
+.hero h1{font-size:clamp(2.8rem,8vw,6rem);font-weight:800;letter-spacing:-.03em}
+.hero p.lead{font-size:1.25rem;color:var(--muted);max-width:34rem;margin:1.5rem 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.5rem;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--on-accent)}
+.btn.alt{color:var(--accent)}
+.bars{display:flex;align-items:flex-end;gap:.6rem;height:14rem}
+.bars span{flex:1;background:var(--accent);border-radius:.3rem .3rem 0 0;height:var(--h);transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*90ms)}
+.bars span:nth-child(even){opacity:.55}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.bars span{animation:none}html{scroll-behavior:auto}}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:2rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.about p{margin:0 0 1rem;max-width:36rem}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.5rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.75rem;display:flex;flex-direction:column;gap:.9rem}
+.card h3{font-size:1.4rem}
+.card p{margin:0;color:var(--muted)}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.tags li{list-style:none;border:1px solid var(--line);border-radius:2rem;padding:.15rem .75rem;font-size:.9rem}
+.tags{padding:0;margin:0}
+.card.todo{border-style:dashed;background:transparent}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem}
+.skills h3{font-size:1.2rem;margin-bottom:.5rem}
+.skills p{margin:0;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:3px solid var(--accent)}
+.timeline li{position:relative;padding:0 0 1.75rem 1rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 8px);top:.55rem;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.timeline time{display:block;color:var(--muted);font-size:.95rem}
+.timeline strong{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+.contact p{max-width:36rem;margin:0 0 1.5rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero,.about{grid-template-columns:1fr;gap:2rem}.hero{padding-top:2rem}.bars{height:8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<strong>Kyliane Atadi</strong>
+<nav aria-label="Navigation principale">
+<a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div>
+<h1>Kyliane Atadi</h1>
+<p class="lead">Étudiante en Finance Digitale à Dakar, je transforme des données financières en décisions claires. Je recherche un poste de Data Analyst.</p>
+<div class="btns"><a class="btn main" href="#projets">Voir mes projets</a><a class="btn alt" href="#contact">Me contacter</a></div>
+</div>
+<div class="bars" aria-hidden="true">
+<span style="--h:35%;--i:0"></span><span style="--h:55%;--i:1"></span><span style="--h:42%;--i:2"></span><span style="--h:78%;--i:3"></span><span style="--h:64%;--i:4"></span><span style="--h:92%;--i:5"></span><span style="--h:70%;--i:6"></span>
+</div>
+</div>
+
+<section id="apropos">
+<div class="wrap" style="padding:0">
+<h2>À propos</h2>
+<div class="about">
+<div>
+<p>Je suis en Master 1 Finance Digitale à l’Institut Supérieur de Management (ISM) de Dakar. Ma formation me place à la rencontre de la finance, de la technologie et de la donnée.</p>
+<p>J’ai aussi travaillé comme assistante technico-commerciale chez Grazeina Group, où j’ai appris à répondre aux besoins concrets de clients et d’équipes.</p>
+</div>
+<div>
+<p>Je me forme en continu sur DataCamp (Python, Excel, statistiques) et je construis des projets qui portent sur des sujets réels, comme l’inclusion financière au Sénégal.</p>
+<p>Ce que je cherche : un poste de Data Analyst où je peux nettoyer, analyser et raconter les données.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projets">
+<div class="wrap" style="padding:0">
+<h2>Projets</h2>
+<div class="projects">
+<article class="card">
+<h3>Inclusion financière au Sénégal</h3>
+<p>Analyse de l’accès au mobile money et aux comptes bancaires au Sénégal à partir de l’enquête Global Findex 2024.</p>
+<ul class="tags"><li>Python</li><li>Global Findex 2024</li><li>Analyse exploratoire</li></ul>
+<a href="#">Voir le dépôt GitHub</a>
+</article>
+<article class="card todo">
+<h3>Prochain projet</h3>
+<p>Cet espace accueillera ton prochain projet data : problème, données, méthode et résultat.</p>
+<a href="#">Ajouter le lien du projet</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="competences">
+<div class="wrap" style="padding:0">
+<h2>Compétences</h2>
+<div class="skills">
+<div><h3>Analyse de données</h3><p>Python, Excel, nettoyage et exploration de jeux de données.</p></div>
+<div><h3>Statistiques</h3><p>Statistiques descriptives et inférentielles, certification DataCamp.</p></div>
+<div><h3>Finance digitale</h3><p>Paiements mobiles, inclusion financière, services financiers numériques.</p></div>
+<div><h3>Relation client</h3><p>Une expérience technico-commerciale pour comprendre le besoin avant l’analyse.</p></div>
+</div>
+</div>
+</section>
+
+<section id="parcours">
+<div class="wrap" style="padding:0">
+<h2>Parcours et certifications</h2>
+<ol class="timeline">
+<li><time>Août 2025 – août 2026</time><strong>Assistante technico-commerciale</strong><br>Grazeina Group (Grazeina Technologies, La Grazeina)</li>
+<li><time>Octobre 2025 – juillet 2027</time><strong>Master 1 Finance Digitale</strong><br>ISM – Institut Supérieur de Management, Dakar</li>
+<li><time>Février 2026</time><strong>Introduction to Data for Decision Makers</strong><br>Job simulation BCG X, via Forage</li>
+<li><time>Juillet 2026</time><strong>Introduction to Statistics</strong><br>Certification DataCamp</li>
+</ol>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap" style="padding:0">
+<h2>Contact</h2>
+<p>Je suis disponible pour un poste de Data Analyst. Écris-moi, je réponds vite.</p>
+<div class="btns">
+<a class="btn main" href="mailto:ton.email@exemple.com">Envoyer un e-mail</a>
+<a class="btn alt" href="#">LinkedIn</a>
+<a class="btn alt" href="#">GitHub</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>© 2026 Kyliane Atadi. Dakar, Sénégal.</footer>
+</div>
+</body>
+</html>
